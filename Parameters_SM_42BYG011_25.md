@@ -19,14 +19,14 @@
 ## Example parameter values
 | Parameter | 24V | 48V |
 | --- | --- | --- |
-| KVAL_HOLD | 20 | 10 |
-| KVAL_RUN | 169 |  |
-| KVAL_ACC | 169 |  |
-| KVAL_DEC | 169 |  |
-| INT_SPEED | 8070 |  |
-| ST_SLP | 52 |  |
-| FN_SLP_ACC | 142 |  |
-| FN_SLP_DEC | 142 |  |
+| KVAL_HOLD | 54 | 27 |
+| KVAL_RUN | 169 | 85 |
+| KVAL_ACC | 169 | 85 |
+| KVAL_DEC | 169 | 85 |
+| INT_SPEED | 8070 | 8070 |
+| ST_SLP | 52 | 26 |
+| FN_SLP_ACC | 142 | 71 |
+| FN_SLP_DEC | 142 | 71 |
 
 Config file(24V) : [config.txt](https://github.com/kanta/STEP400_prototype/blob/master/rev4/configTool/sample-setups/SM-42BYG011_24V/config.txt)
  
