@@ -17,14 +17,14 @@
 ## Example parameter values
 | Parameter | 24V | 48V |
 | --- | --- | --- |
-| KVAL_HOLD | 20 | 10 |
-| KVAL_RUN | 56 |  |
-| KVAL_ACC | 56 |  |
-| KVAL_DEC | 56 |  |
-| INT_SPEED | 5465 |  |
-| ST_SLP | 10 |  |
-| FN_SLP_ACC | 54 |  |
-| FN_SLP_DEC | 54 |  |
+| KVAL_HOLD | 15 | 7 |
+| KVAL_RUN | 42 | 21 |
+| KVAL_ACC | 42| 21 |
+| KVAL_DEC | 42| 21 |
+| INT_SPEED | 4298 | 4298 |
+| ST_SLP | 10 | 5 |
+| FN_SLP_ACC | 52 | 26 |
+| FN_SLP_DEC | 52 | 26 |
 
 Config file(24V) : [config.txt](https://github.com/ponoor/STEP400/blob/master/configTool/sample-setups/ST-42BYH1684-1612_24V/config.txt)
  
