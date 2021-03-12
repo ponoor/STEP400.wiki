@@ -29,8 +29,8 @@
 | FN_SLP_ACC | 52 |34| 26 | 1A |
 | FN_SLP_DEC | 52 |34| 26 |1A|
 
-Config file(24V) : [config.txt](https://github.com/ponoor/STEP400/blob/master/configTool/sample-setups/ST-42BYH1684-1612_24V/config.txt)
-
+- Config file(24V) : [config.txt](https://github.com/ponoor/STEP400/blob/master/configTool/sample-setups/ST-42BYH1684-1612_24V/config.txt)
+- Config file(48V) : [config.txt]()
 
 ## BEMF compensation curve
 <img src="https://ponoor.com/cms/wp-content/uploads/2021/03/st-42byh1684-1612-24v.png" width="400" />
