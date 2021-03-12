@@ -14,17 +14,24 @@
 | Holding Torque | 4.4Kgf.cm |  | 
 | Ke [V/Hz] |  | 0.0151 |
 
+### Measured waveform
+<img src="https://ponoor.com/cms/wp-content/uploads/2021/03/waveform-ST-42BYH1684-1612.png" width="800" />
+
 ## Example parameter values
-| Parameter | 24V | 48V |
-| --- | --- | --- |
-| KVAL_HOLD | 15 | 7 |
-| KVAL_RUN | 42 | 21 |
-| KVAL_ACC | 42| 21 |
-| KVAL_DEC | 42| 21 |
-| INT_SPEED | 4298 | 4298 |
-| ST_SLP | 10 | 5 |
-| FN_SLP_ACC | 52 | 26 |
-| FN_SLP_DEC | 52 | 26 |
+| Parameter | 24V DEC| 24V HEX | 48V DEC | 48V HEX |
+| --- | --- | --- | --- | --- |
+| KVAL_HOLD | 15 |F| 7 | 7 |
+| KVAL_RUN | 42 |2A| 21 | 15 |
+| KVAL_ACC | 42|2A| 21 | 15 |
+| KVAL_DEC | 42|2A| 21 | 15 |
+| INT_SPEED | 4298 |10CA| 4298 | 10CA |
+| ST_SLP | 10 |A| 5 | 5 |
+| FN_SLP_ACC | 52 |34| 26 | 1A |
+| FN_SLP_DEC | 52 |34| 26 |1A|
 
 Config file(24V) : [config.txt](https://github.com/ponoor/STEP400/blob/master/configTool/sample-setups/ST-42BYH1684-1612_24V/config.txt)
- 
+
+
+## BEMF compensation curve
+<img src="https://ponoor.com/cms/wp-content/uploads/2021/03/st-42byh1684-1612-24v.png" width="400" />
+<img src="https://ponoor.com/cms/wp-content/uploads/2021/03/st-42byh1684-1612-48v.png" width="400" />
