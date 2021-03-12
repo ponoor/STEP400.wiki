@@ -22,3 +22,9 @@ We are currently testing the following motors:
 | PKP243D23 | NEMA17 | 0.78ohm | 1.4mH | 2.3A | 1.8V | 0.35Nm |
 | PKP246D23 | NEMA17 | 1.4ohm | 3.3mH | 2.3A | 3.2V | 0.99Nm |
 
+### Usongshine
+| MPN | Size | Resistance | Inductance | Phase Current | Voltage | Holding Torque |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17HS1023| NEMA17 | 4.0ohm | 3.2mH | 0.7A | 12V | 14N.cm |
+| 17HS2408S| NEMA17 | 8.0ohm | 10mH | 0.6A | 4.8V | 15N.cm |
+| 17HS3401S| NEMA17 | 2.4ohm | 2.8mH | 1.3A |  | 28N.cm |
