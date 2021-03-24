@@ -28,8 +28,6 @@
 | FN_SLP_ACC |30|1E|15|F|
 | FN_SLP_DEC |30|1E|15|F|
 
-- Config file(24V) : [config.txt]()
-- Config file(48V) : [config.txt]()
 
 ## BEMF compensation curve
 <img src="https://ponoor.com/cms/wp-content/uploads/2021/03/pkp243d23_24v.png" alt="compensation curve 24V" width="400" />
