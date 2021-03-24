@@ -31,9 +31,6 @@
 | FN_SLP_ACC | 142 |8E| 71 |47|
 | FN_SLP_DEC | 142 |8E| 71 |47|
 
-- Config file(24V) : [config.txt](https://github.com/kanta/STEP400_prototype/blob/master/rev4/configTool/sample-setups/SM-42BYG011_24V/config.txt)
-- Config file(48V) : [config.txt]()
-
 ## BEMF compensation curve
 <img src="https://ponoor.com/cms/wp-content/uploads/2021/03/SM-42BYG011-24V.png" alt="compensation curve 24V" width="400" />
 <img src="https://ponoor.com/cms/wp-content/uploads/2021/03/SM-42BYG011_48V.png" alt="compensation curve 48V" width="400" />
