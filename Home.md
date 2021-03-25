@@ -20,14 +20,20 @@ We are currently testing the following motors:
 ### Orientalmotor
 | MPN | Size | Resistance | Inductance | Phase Current | Voltage | Holding Torque | Ke | Config Files|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PKP213D05 | 20x20mm | 8.5ohm | 4.1mH | 0.5A | 4.25V | 0.02Nm |-|-|
+| PKP213D05 | NEMA8 | 8.5ohm | 4.1mH | 0.5A | 4.25V | 0.02Nm |-|-|
+| PKP223D15 | NEMA11 | 1.18ohm | 0.96mH | 1.5A | 1.77V | 0.095Nm |-|-|
 | PKP243D23 | NEMA17 | 0.78ohm | 1.4mH | 2.3A | 1.8V | 0.35Nm |0.0148| [24V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/PKP243D23_24V.json) [48V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/PKP243D23_48V.json) [72V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/PKP243D23_72V.json) |
 | PKP246D23 | NEMA17 | 1.4ohm | 3.3mH | 2.3A | 3.2V | 0.99Nm |0.0431| [24V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/PKP246D23_24V.json) [48V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/PKP246D23_48V.json) [72V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/PKP246D23_72V.json) |
 
 ### Usongshine
 | MPN | Size | Resistance | Inductance | Phase Current | Voltage | Holding Torque |Ke|Config Files|
 | --- | --- | --- | --- | --- | --- | --- |---|---|
-| 17HS1023| NEMA17 | 4.0ohm | 3.2mH | 0.7A | 12V | 14N.cm |-|-|
 | 17HS2408S| NEMA17 | 8.0ohm | 10mH | 0.6A | 4.8V | 12N.cm |0.0405| [24V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/17HS2408S_24V.json) [48V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/17HS2408S_48V.json) [72V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/17HS2408S_72V.json) |
 | 17HS3401S| NEMA17 | 2.4ohm | 2.8mH | 1.3A |  | 28N.cm |0.02753| [24V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/17HS3401S_24V.json) [48V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/17HS3401S_48V.json) [72V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/17HS3401S_72V.json) |
+| 17HS4023| NEMA17 | 4.0ohm | 3.2mH | 0.7A | 12V | 14N.cm |-|-|
 | 17HS4401S| NEMA17 | 1.5ohm | 2.8mH | 1.7A |  | 40N.cm |0.02753| [24V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/17HS4401S_24V.json) [48V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/17HS4401S_48V.json) [72V](https://github.com/ponoor/STEP400/blob/develop/configTool/sample-setups/17HS4401S_72V.json) |
+
+### STEPPER ONLINE
+| MPN | Size | Resistance | Inductance | Phase Current | Voltage | Holding Torque |Ke|Config Files|
+| --- | --- | --- | --- | --- | --- | --- |---|---|
+| [17HS08-1004S](https://www.omc-stepperonline.com/nema-17-bipolar-1-8deg-16ncm-22-6oz-in-1a-3-7v-42x42x20mm-4-wires.html)|NEMA17|3.7ohm|4.5mH|1.0A|3.7V|16N.cm|-|-|
